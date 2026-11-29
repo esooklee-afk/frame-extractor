@@ -1,0 +1,32 @@
+# Frame Extractor 🎬
+
+동영상에서 원하는 장면을 쉽게 골라 이미지로 저장하는 도구입니다.
+
+A simple tool for picking scenes from a video and saving them as images.
+
+👉 **바로 사용하기 / Try it:** https://esooklee-afk.github.io/frame-extractor/
+
+## 왜 만들었나요? / Why
+
+창작 수업에서 아이들이 동영상 속 장면을 골라 쓰고 싶어 했지만,
+원하는 순간을 정확히 멈추고 캡처하는 일이 아이들에게는 너무 어려웠습니다.
+이 도구는 그 과정을 아이들도 혼자 할 수 있을 만큼 쉽게 만듭니다.
+
+In creative classes, children wanted to use scenes from videos,
+but pausing at the exact moment and capturing it was too hard for them.
+This tool makes it simple enough for kids to do on their own.
+
+## 수업에서의 활용 / In the classroom
+
+초등학생 대상 미디어콘텐츠 교육 수업(매주 1회, 2시간)에서 사용하고 있습니다.
+
+Used in a weekly 2-hour media-content class for elementary school students.
+
+## 사용 방법 / Getting started
+
+설치 없이 링크만 열면 바로 사용할 수 있습니다.
+No installation needed. Just open the link above.
+
+## 라이선스 / License
+
+MIT
